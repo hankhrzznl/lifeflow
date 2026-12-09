@@ -1,4 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "nextjs"
+  "framework": "nextjs",
+  "redirects": [
+    { "source": "/web.html", "destination": "/", "permanent": false },
+    { "source": "/m/today.html", "destination": "/", "permanent": false },
+    { "source": "/m/:path*", "destination": "/", "permanent": false }
+  ]
 }
